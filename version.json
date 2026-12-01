@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "3.9",
-  "apkUrl": "https://github.com/im-mhossain/aspirants-planner-updates/releases/download/v3.9/Aspirant.s.Planner.3.9.apk",
+  "versionCode": 13,
+  "versionName": "4.0",
+  "apkUrl": "https://github.com/im-mhossain/aspirants-planner-updates/releases/download/v4.0/Aspirant.s.Planner.4.0.apk",
   "changelog": "Aspirant's Planner – নতুন পরিবর্তন\n\nফোকাস টাইমার\n• স্ক্রিন অফ থাকলেও টাইমার চলে (ফোরগ্রাউন্ড সার্ভিস)\n• নোটিফিকেশনে চলমান সময় দেখায়, ট্যাপ করলে অ্যাপ আবার খোলে\n• ফোকাসের সময় স্ক্রিন জোর করে জাগিয়ে রাখা বন্ধ করা হয়েছে\n\nডেইলি প্ল্যানার\n• আলাদা Floating Button: + Topic বাটন থেকে সম্পূর্ণ আলাদা থাকবে।\n• নতুন আইকন: Calendar ও History-এর সমন্বয়ে কাস্টম SVG আইকন।\n• Login-based visibility: শুধু লগইন করা ব্যবহারকারীর Planner স্ক্রিনে দেখা যাবে।\n• Guest mode: লগইন না করা অবস্থায় বাটনটি লুকানো থাকবে।\n• আলাদা HTML পেজ: ক্লিক করলে today-in-history.html খুলবে।\n• WebView navigation: লিংকটি অ্যাপের ভেতরেই খোলার জন্য তৈরি করা হয়েছে।\n• Responsive design: মোবাইল স্ক্রিন ও Safe Area অনুযায়ী বাটনের অবস্থান ঠিক করা হয়েছে।\n• আগের ডিজাইন সংরক্ষণ: মূল Planner-এর CSS ও + Topic বাটন পরিবর্তন না করে নতুন CSS ও JavaScript যোগ করা হয়েছে।"
 }
