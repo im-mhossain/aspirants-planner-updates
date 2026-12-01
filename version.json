@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "3.7",
-  "apkUrl": "https://github.com/im-mhossain/aspirants-planner-updates/releases/download/v3.8/Aspirant.s.Planner.3.8.apk",
+  "versionCode": 12,
+  "versionName": "3.9",
+  "apkUrl": "https://github.com/im-mhossain/aspirants-planner-updates/releases/download/v3.9/Aspirant.s.Planner.3.9.apk",
   "changelog": "
 Aspirant's Planner – নতুন পরিবর্তন
 
@@ -11,18 +11,13 @@ Aspirant's Planner – নতুন পরিবর্তন
 • ফোকাসের সময় স্ক্রিন জোর করে জাগিয়ে রাখা বন্ধ করা হয়েছে
 
 ডেইলি প্ল্যানার
-• স্টাডি ট্র্যাকার এখন শীর্ষ ৩ অগ্রাধিকারের আগে
-• নতুন হিরো কার্ড: পরীক্ষার কাউন্টডাউন ("৪৫ দিন বাকি") ও পরীক্ষার তারিখ সেট করার বাটন
-• সব কার্ডের একরকম নতুন স্টাইল (গোল কোণ, হালকা বর্ডার)
-• ভাসমান "+" বাটন: নতুন কাজ, নতুন শিডিউল, শীর্ষ ৩ অগ্রাধিকার,
-  নোট ও কৃতজ্ঞতা, দিনের রিফ্লেকশন যোগ বা সম্পাদনা এই মেনু থেকেই
-• শীর্ষ ৩, Smart To-Do, নোট, কৃতজ্ঞতা, রিফ্লেকশন এখন বাইরে শুধু দেখার জন্য
-• কিছু না লিখলে নোট ও রিফ্লেকশনের কার্ড লুকানো থাকে
-• Today's Goals ও Daily Progress সেকশন লুকানো হয়েছে
-
-আপডেট
-• About-এর "Check update" এখন অ্যান্ড্রয়েডের নিজস্ব নেটওয়ার্ক দিয়ে চলে
-• ব্যর্থ হলে ইন্টারনেট নেই আর সার্ভারে তথ্য নেই আলাদা করে দেখায়
-  
+আলাদা Floating Button: + Topic বাটন থেকে সম্পূর্ণ আলাদা থাকবে।
+নতুন আইকন: Calendar ও History-এর সমন্বয়ে কাস্টম SVG আইকন।
+Login-based visibility: শুধু লগইন করা ব্যবহারকারীর Planner স্ক্রিনে দেখা যাবে।
+Guest mode: লগইন না করা অবস্থায় বাটনটি লুকানো থাকবে।
+আলাদা HTML পেজ: ক্লিক করলে today-in-history.html খুলবে।
+WebView navigation: লিংকটি অ্যাপের ভেতরেই খোলার জন্য তৈরি করা হয়েছে।
+Responsive design: মোবাইল স্ক্রিন ও Safe Area অনুযায়ী বাটনের অবস্থান ঠিক করা হয়েছে।
+আগের ডিজাইন সংরক্ষণ: মূল Planner-এর CSS ও + Topic বাটন পরিবর্তন না করে নতুন CSS ও JavaScript যোগ করা হয়েছে।
 "
 }
